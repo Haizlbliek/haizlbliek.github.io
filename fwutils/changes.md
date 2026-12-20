@@ -10,6 +10,10 @@ title: Changes & Fixes
 - Fixed `ExitKey` announcement storing being handled raw, causing issues when the wrong characters were included.
 - Fixed `CloverDodder`s randomizing colors rapidly when transitioning palettes
 - Fixed a crash with custom terrain objects (`Lillypad`, `IceCube`)
+- Added `ColoredZapCoil` object
+- Added `ColoredZapCoilLight` object
+- Added `WaterExtraBuoyancy` effect
+- Added `ElectricDeathCustomization` effect
 
 ## Unsorted
 
