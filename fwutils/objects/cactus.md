@@ -2,16 +2,18 @@
 layout: wiki-item
 title: Cactus
 infobox_image: /assets/img/cactus.png
-infobox_dev_image: /assets/img/devtools-cactus.png
 infobox_object: Cactus
 ---
 
 Cactus is an organic object used for decoration and gameplay. It resembles a real-life cactus and features a distinct, slow-swaying visual effect.
 
-{% include todo.html text="Add dev tools version of thumbnail" %}
 {% include todo.html text="Add interactive demostration" %}
 
 ## Object Settings
+
+<div class="infobox-img-container" onclick="openLightbox('/assets/img/cactus-devtools.png')" style="cursor: zoom-in; overflow: hidden;">
+	<img src="/assets/img/cactus-devtools.png" alt="Dev Tools Cactus">
+</div>
 
 ### Seed
 

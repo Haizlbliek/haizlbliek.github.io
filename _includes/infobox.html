@@ -4,10 +4,6 @@
 	<div class="infobox-img-container" onclick="openLightbox('{{ include.image | relative_url }}')" style="cursor: zoom-in; overflow: hidden;">
 		<img src="{{ include.image | relative_url }}" alt="{{ include.name }}">
 	</div>
-	<!-- TODO -->
-	<!-- <div class="infobox-img-container" onclick="openLightbox('{{ include.dev_image | relative_url }}')" style="cursor: zoom-in; overflow: hidden;">
-		<img src="{{ include.dev_image | relative_url }}" alt="Dev Tools {{ include.name }}">
-	</div> -->
 
 	<table>
 		{% for pair in include %}

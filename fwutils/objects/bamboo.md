@@ -6,3 +6,5 @@ infobox_object: Bamboo
 ---
 
 {% include todo.html %}
+
+Climbable bendy pole.
